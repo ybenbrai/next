@@ -19,6 +19,17 @@ export const gameConfig = {
       y: parseInt(process.env.NEXT_PUBLIC_CAMERA_POSITION_Y || "5"),
       z: parseInt(process.env.NEXT_PUBLIC_CAMERA_POSITION_Z || "10"),
     },
+    follow: {
+      offsetX: parseInt(process.env.NEXT_PUBLIC_CAMERA_OFFSET_X || "0"),
+      offsetY: parseInt(process.env.NEXT_PUBLIC_CAMERA_OFFSET_Y || "5"),
+      offsetZ: parseInt(process.env.NEXT_PUBLIC_CAMERA_OFFSET_Z || "10"),
+      smoothness: parseFloat(
+        process.env.NEXT_PUBLIC_CAMERA_SMOOTHNESS || "0.05"
+      ),
+      sensitivity: parseFloat(
+        process.env.NEXT_PUBLIC_CAMERA_SENSITIVITY || "0.002"
+      ),
+    },
   },
 
   player: {

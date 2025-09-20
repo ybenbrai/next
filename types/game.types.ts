@@ -51,6 +51,13 @@ export interface CameraConfig {
     y: number;
     z: number;
   };
+  follow: {
+    offsetX: number;
+    offsetY: number;
+    offsetZ: number;
+    smoothness: number;
+    sensitivity: number;
+  };
 }
 
 export interface LightingConfig {
